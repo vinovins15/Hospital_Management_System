@@ -16,3 +16,5 @@ A web-based application designed to manage hospital operations efficiently inclu
 - Appointment Scheduling
 - Database Integration
 - CRUD Operations
+## 👩‍💻 Author
+Vinotha Muthukrishnan
